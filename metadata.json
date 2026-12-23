@@ -1,0 +1,6 @@
+{
+  "name": "VisionAI Pro - Professional AI Image Analyzer",
+  "description": "Professional AI Image Analyzer Website with advanced vision AI, 12-point comprehensive analysis, AI chat about images, history, and report exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
